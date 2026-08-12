@@ -20,14 +20,18 @@ By examining Manila through the perspectives of four artists, the project reveal
 
 
 ***After Hours Atlas*** 
+
 by Rhaz oriente
+
 translates the recurring rhythms of a Friday night in Poblacion into a celestial map. Drawing from patterns of nighttime activity, the work transforms sites of gathering, movement, and exchange into a constellation of mapped sites whose connections shift over time.
 Using the visual language of constellations, the installation proposes an alternate atlas of the city. Rather than mapping streets and buildings, it traces connections between places, revealing how a different geography emerges after business hours.
 Projected onto suspended frosted acrylic, the constellation moves between map and night sky. As patterns emerge and dissolve throughout the evening, the work invites viewers to consider how cities are shaped not only by geography, but also by the rhythms, connections, and shared routines that unfold after dark.
 
 
 ***panaginip sa 19th ave. (dreams in 19th ave.)*** 
+
 by Shara Francisco
+
 is a generative video piece that constructs a
 speculative memoryscape of the shared history and effect of urban migration, interlacing the
 artist’s provincial recollections with those of her relatives. The work inquires on the layered
@@ -38,12 +42,15 @@ fragmented, nonlinear structure of recollection where converging pasts recontext
 artist relates to and perceives her own ties to these places.
 
 **Untitled** 
+
 by Christina Lopez
+
 is the moving-image component of the multimedia installation **untitled (*interfacing under the same sun*)**, originally presented at ALT PH 2026. Lopez began experimenting with image generation well before "generative AI" and "slop" entered the mainstream lexicon. In this piece, she deliberately obstructs these images, obscuring them into a haze-like film.
 This aesthetic mirrors the oppressive presence of giant billboards along EDSA and the city's pervasive pollution. Simultaneously, it captures the sensory fatigue of modern life, where an endless deluge of physical and screen-based media numbs our daily perception.
 
-Sign of Times
+**Sign of Times**
 by Roan Alvarez
+
 is a free-form circuit sculpture that draws on the resourceful DIY ethos of Recto Street. Its visual language references the cinematic atmosphere of _Maynila: Sa mga Kuko ng Liwanag_, borrowing directly from the hand-painted lettering of the Chua Tek Trading Company sign and the ambient glow of the film’s neon landscape.
 Moving beyond static illuminated signage, Alvarez utilizes microcontroller technology to transform LEDs into a dynamic medium. The sculpture functions as an interactive display matrix where fluid text, hidden messages, and coded scripts can be continually projected, decoded, and reimagined.
 
