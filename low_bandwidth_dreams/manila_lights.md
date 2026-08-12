@@ -18,6 +18,7 @@ Manila is a city defined by contradictions—a capital that dazzles with relentl
 This project invited artists to engage with Lino Brocka’s seminal film, _Manila: In the Claws of Light_ (_Manila: Sa mga Kuko ng Liwanag_), using its stark portrayal of urban life as a lens to explore the city's complex layers of past, present, and future.
 By examining Manila through the perspectives of four artists, the project reveals how the city’s artificial brilliance often serves as a backdrop to its most profound human experiences:
 
+----
 
 ***After Hours Atlas*** 
 
@@ -29,6 +30,7 @@ Using the visual language of constellations, the installation proposes an altern
 
 Projected onto suspended frosted acrylic, the constellation moves between map and night sky. As patterns emerge and dissolve throughout the evening, the work invites viewers to consider how cities are shaped not only by geography, but also by the rhythms, connections, and shared routines that unfold after dark.
 
+---
 
 ***panaginip sa 19th ave. (dreams in 19th ave.)*** 
 
@@ -43,6 +45,8 @@ better life. Through the episodic recreation of a shared familial memory, the pi
 fragmented, nonlinear structure of recollection where converging pasts recontextualizes how the
 artist relates to and perceives her own ties to these places.
 
+----
+
 **Untitled** 
 
 by Christina Lopez
@@ -51,7 +55,10 @@ is the moving-image component of the multimedia installation **untitled (*interf
 
 This aesthetic mirrors the oppressive presence of giant billboards along EDSA and the city's pervasive pollution. Simultaneously, it captures the sensory fatigue of modern life, where an endless deluge of physical and screen-based media numbs our daily perception.
 
-**Sign of Times**
+---
+
+**Sign of the Times**
+
 by Roan Alvarez
 
 is a free-form circuit sculpture that draws on the resourceful DIY ethos of Recto Street. Its visual language references the cinematic atmosphere of _Maynila: Sa mga Kuko ng Liwanag_, borrowing directly from the hand-painted lettering of the Chua Tek Trading Company sign and the ambient glow of the film’s neon landscape.
