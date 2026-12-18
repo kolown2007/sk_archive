@@ -14,9 +14,19 @@ status: published
 ## Manila Lights
 by Low Bandwidth Dreams
 
-Manila is a city defined by contradictions—a capital that dazzles with relentless neon and commercial glow, yet frequently hides its deepest struggles in the shadows. 
-This project invited artists to engage with Lino Brocka’s seminal film, _Manila: In the Claws of Light_ (_Manila: Sa mga Kuko ng Liwanag_), using its stark portrayal of urban life as a lens to explore the city's complex layers of past, present, and future.
-By examining Manila through the perspectives of four artists, the project reveals how the city’s artificial brilliance often serves as a backdrop to its most profound human experiences:
+Manila thrives on contradiction, where a relentless commercial glow masks the deep-seated struggles within its shadows.
+
+For this project, four artists came together to engage with Lino Brocka’s film "Maynila, Sa mga Kuko ng Liwanag", using its stark portrayal of urban life as a lens to explore the city's complex layers of past, present, and future. However, instead of adopting the perspective of the provincial migrant (_probinsyano_) as the film does, the project centers on their viewpoints as locals born and raised in Manila and the Greater Manila Area.
+
+While Brocka’s film captures an era defined by the contrast between neon light and hand-lettered signage, these four artists engage with a modern cityscape dominated by digital LEDs and printed tarpaulins. By examining Manila through their distinct perspectives, the project reveals the striking similarities and contrasts between the 1970s and the present, showing how the city remains perpetually defined by crisis across generations.
+
+- **Rhaz Oriente’s _"After Hours Atlas"_** translates the recurring rhythms of a Friday night in Poblacion, Makati into a celestial map.
+
+- **Roan Alvarez’s _"Sign of Times"_** draws on the resourceful DIY ethos of Recto Street.
+    
+- **Shara Francisco’s _"panaginip sa 19th ave."_** weaves together fragmented family memories of urban migration to examine how Filipinos navigate their connection to their provincial ancestral roots.
+    
+- **Christina Lopez’s _"Untitled"_** mirrors EDSA's oppressive billboards and pollution, capturing the sensory fatigue of an overstimulated city.
 
 ----
 

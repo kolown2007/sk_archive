@@ -1,3 +1,8 @@
 
-***The Low Bandwidth Dreams 1*** is officially over. The peer-to-peer learning exploration started in October 2025. As planned it will have a duration of one year. During those period participants have learned a lot and produced projects that were new to us.  We think those mode of operation does not fit in our current methodology but still need there are more things to be explored. LBD2 will serve as a bridge between the things we learned and the future projects that will we do.
-In that the new iteration LBD2 would be an open working group exploring the questions we encountered during the past year. Since then we learned a lot from collaborating online, to build, and to ship projects. LBD2 will still have a duration of one year and the main goal of the exploration is building tools!
+Low Bandwidth Dreams 1 (LBD1) is officially over. It was a peer-to-peer learning exploration that we started in October 2025. As planned, it lasted one year. During that time, we as participants learned a lot and produced projects that were new to us.
+
+After a year, we think this mode of operation no longer fits our current methodology, but there are still more things to explore. LBD2 will serve as a bridge between what we learned and the projects we will do in the future.
+
+In this new iteration, LBD2 will be an open working group exploring the questions we encountered over the past year. We learned a great deal about collaborating online, building, and shipping projects. LBD2 will also run for one year, and the main goal of the exploration is building tools.
+
+-Roan and Rhaz
